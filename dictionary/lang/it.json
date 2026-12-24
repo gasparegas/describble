@@ -433,7 +433,9 @@
       "rilassata",
       "simpatico",
       "simpatica",
-      "sorrisone"
+      "sorrisone",
+      "smagliante",
+      "sorriso smagliante"
     ],
     "mouth:smirk": [
       "sorrisetto",
@@ -802,7 +804,8 @@
     ],
     "detail:earring": [
       "orecchino",
-      "orecchini"
+      "orecchini",
+      "diamanti"
     ],
     "detail:piercing": [
       "anello al naso",
@@ -1198,7 +1201,9 @@
       "tuta acetata",
       "tuta sportiva",
       "giacca della tuta",
-      "tracksuit"
+      "tracksuit",
+      "sportiva",
+      "sportivo"
     ],
     "eyewear:reading": [
       "occhiali a mezzaluna",
@@ -1739,7 +1744,8 @@
     ],
     "grey": [
       "brizzolato",
-      "grigiastro"
+      "grigiastro",
+      "soprabrizzolato"
     ],
     "red": [
       "rosso di capelli",
@@ -1837,7 +1843,10 @@
     "pupille",
     "iride",
     "folte",
-    "hockey"
+    "hockey",
+    "lisci",
+    "liscio",
+    "avuto"
   ],
   "negations": [
     "senza",

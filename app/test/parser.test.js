@@ -233,3 +233,14 @@ test('words people typed in mid November: jobs, typos, moods and prompt filler',
   // "smart" alone is not a pair of glasses.
   assert.ok(!parse('smart casual').found.includes('eyewear:glasses'));
 });
+
+test('words people typed in December: looks, people, typos and Italian', () => {
+  const cases = {
+    'eyebags': 'detail:bags', 'porcelain': 'skin:pale', 'hazel eyes': 'eyeColor:brown', 'greenhaired guy': 'hairColor:green',
+    'bride': 'hat:veil', 'medieval': 'clothes:armor', 'playful': 'mood:happy', 'ciga': 'detail:cigarette',
+    'spkiy hair': 'hair:spiky', 'occhi tondi': 'eyes:round', 'diamanti': 'detail:earring', 'sportivo': 'clothes:tracksuit',
+    'soprabrizzolato': 'hairColor:grey',
+  };
+  for (const [text, trait] of Object.entries(cases)) assert.ok(parse(text).found.includes(trait), `${text}: ${parse(text).found}`);
+  assert.deepEqual(parse('simple sketch portrait image').unknown, []);
+});

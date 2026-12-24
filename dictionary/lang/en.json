@@ -32,7 +32,8 @@
       "spikey",
       "spikey hair",
       "anime hair",
-      "gelled spikes"
+      "gelled spikes",
+      "spkiy"
     ],
     "hair:curly": [
       "perm",
@@ -370,7 +371,10 @@
       "wide smile",
       "big smile",
       "grinning",
-      "grin"
+      "grin",
+      "playful",
+      "chuckles",
+      "chuckling"
     ],
     "mood:sad": [
       "sad",
@@ -483,7 +487,9 @@
       "dead",
       "dead eyes",
       "dead eyed",
-      "vacant"
+      "vacant",
+      "serious",
+      "neutral expression"
     ],
     "mood:despair": [
       "despair",
@@ -526,7 +532,8 @@
       "devilish grin",
       "evil grin",
       "wonky smile",
-      "wonky grin"
+      "wonky grin",
+      "smrik"
     ],
     "mouth:frown": [
       "frown",
@@ -591,7 +598,9 @@
       "geek",
       "bookish",
       "teacher",
-      "rims"
+      "rims",
+      "nglasses",
+      "clearsunglasses"
     ],
     "eyewear:round": [
       "round glasses",
@@ -626,7 +635,8 @@
       "cool glasses",
       "aviator glasses",
       "wayfarers",
-      "blind"
+      "blind",
+      "sunglglasses"
     ],
     "facial:beard": [
       "beard",
@@ -662,7 +672,8 @@
       "chad",
       "scruffy beard",
       "scruff",
-      "short beard"
+      "short beard",
+      "hstubble"
     ],
     "facial:moustache": [
       "mustache",
@@ -973,7 +984,10 @@
       "ciggy",
       "cig",
       "fag in mouth",
-      "vape"
+      "vape",
+      "ciga",
+      "cigarrete",
+      "ciggar"
     ],
     "detail:pipe": [
       "pipe",
@@ -1045,7 +1059,8 @@
       "zombie",
       "doomer",
       "bags under the eyes",
-      "baggy eyes"
+      "baggy eyes",
+      "eyebags"
     ],
     "detail:mask": [
       "mask",
@@ -1089,7 +1104,8 @@
     ],
     "detail:bandaid": [
       "band aid",
-      "plaster"
+      "plaster",
+      "bandages"
     ],
     "detail:clownNose": [
       "clown",
@@ -1247,7 +1263,8 @@
       "knight",
       "plate armor",
       "chainmail",
-      "knight armor"
+      "knight armor",
+      "medieval"
     ],
     "print:code": [
       "code",
@@ -1282,7 +1299,8 @@
       "gamer",
       "streamer",
       "headset with mic",
-      "microphone headset"
+      "microphone headset",
+      "gaming"
     ],
     "detail:cyborg": [
       "robot",
@@ -1297,7 +1315,9 @@
     ],
     "detail:warpaint": [
       "war paint",
-      "face paint"
+      "face paint",
+      "eyeblack",
+      "eye black"
     ],
     "detail:beautyMark": [
       "neo",
@@ -1442,7 +1462,9 @@
     ],
     "hat:veil": [
       "nun",
-      "nun veil"
+      "nun veil",
+      "veil",
+      "bride"
     ],
     "detail:braces": [
       "braces",
@@ -1494,7 +1516,8 @@
       "eye shadow",
       "smoky eyes",
       "liner",
-      "eye liner"
+      "eye liner",
+      "glitter"
     ],
     "detail:fangs": [
       "fangs",
@@ -1779,7 +1802,10 @@
       "young adult",
       "youngster",
       "yong",
-      "younger"
+      "younger",
+      "twenties",
+      "millennial",
+      "millenial"
     ],
     "age:old": [
       "old",
@@ -1832,13 +1858,18 @@
       "lighter skin",
       "very light skin",
       "porcelain skin",
-      "campire"
+      "campire",
+      "porcelain",
+      "porcelian"
     ],
     "clothes:turtleneck": [
       "turtleneck",
       "turtle neck",
       "roll neck",
       "polo neck"
+    ],
+    "hairColor:green": [
+      "greenhaired"
     ]
   },
   "colors": {
@@ -1866,7 +1897,8 @@
       "beige",
       "camel",
       "browner",
-      "brownish"
+      "brownish",
+      "hazel"
     ],
     "red": [
       "red",
@@ -2203,7 +2235,54 @@
     "faded",
     "voluminous",
     "calm",
-    "haircut"
+    "haircut",
+    "good",
+    "illustration",
+    "image",
+    "just",
+    "portrait",
+    "software",
+    "minimalist",
+    "haired",
+    "quirky",
+    "cool",
+    "ambitious",
+    "androgynous",
+    "androgyno",
+    "animated",
+    "antisocial",
+    "artistic",
+    "background",
+    "distinctive",
+    "documentary",
+    "exaggerated",
+    "fantastic",
+    "fashionable",
+    "favorite",
+    "featuring",
+    "iconic",
+    "inspired",
+    "linework",
+    "love",
+    "lover",
+    "loves",
+    "made",
+    "make",
+    "often",
+    "occasionally",
+    "picture",
+    "protective",
+    "rough",
+    "silhouette",
+    "silh",
+    "simple",
+    "sketch",
+    "sketchy",
+    "sometimes",
+    "some",
+    "them",
+    "through",
+    "surekli"
   ],
   "negations": [
     "no",

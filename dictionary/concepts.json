@@ -1203,6 +1203,12 @@
       }
     },
     {
+      "id": "hairColor:green",
+      "label": {
+        "it": "capelli verdi"
+      }
+    },
+    {
       "id": "clothesColor:green",
       "label": {
         "it": "soldato"

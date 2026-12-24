@@ -2,6 +2,16 @@
 
 All notable changes to Describble. The version is shown in the website footer.
 
+## 0.4.9 (2026-12-24)
+
+More words people typed.
+
+- Looks: "eyebags", "bandages", "eyeblack", "glitter", "porcelain", "hazel eyes", "greenhaired".
+- People and moods: "bride", "veil", "medieval", "gamer", "playful", "serious", "millennial".
+- Typos: "ciga", "cigarrete", "nglasses", "spkiy", "smrik", "hstubble".
+- Italian: "occhi tondi", "diamanti", "sorriso smagliante", "sportivo", "soprabrizzolato".
+- Common words like "image", "portrait", "simple" or "sketch" are no longer reported as unknown.
+
 ## 0.4.8 (2026-11-16)
 
 More words people typed.
